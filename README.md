@@ -1,5 +1,5 @@
 <div>
-  <img align="right" width="550" src="./coding.svg" alt="Animación de desarrollo" />
+  <img align="right" width="320" src="./coding.svg" alt="Animación de desarrollo" />
 
   <h1>Hola, soy Daniel Suarez 👋</h1>
   <p><b>Estudiante de Ingeniería de Sistemas y Computación<br/>Full Stack Developer & Sistemas Embebidos</b></p>
@@ -8,7 +8,7 @@
     <a href="mailto:danielsuarezsandboard@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
-    <a href="www.linkedin.com/in/daniel-suarez-6b3b54456">
+    <a href="https://www.linkedin.com/in/daniel-suarez-6b3b54456">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
     <a href="https://www.instagram.com/danii.sz_/">
