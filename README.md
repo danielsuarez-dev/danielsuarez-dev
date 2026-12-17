@@ -77,14 +77,11 @@ const whatDrivesMe = {
   <img src="https://streak-stats.demolab.com?user=danielsuarez-dev&theme=tokyonight&hide_border=true" />
 </div>
 
-<!-- Opcional: descomenta si quieres añadir la gráfica de actividad -->
-<!--
+
 <div align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=danielsuarez-dev&theme=tokyo-night&hide_border=true" width="95%" />
 </div>
--->
 
----
 
 ### 📫 Conectemos
 
