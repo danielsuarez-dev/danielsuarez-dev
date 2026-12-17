@@ -1,7 +1,8 @@
+<h1>Hola, soy Daniel Suarez 👋</h1>
+
 <div>
   <img align="right" width="320" src="./coding.svg" alt="Animación de desarrollo" />
 
-  <h1>Hola, soy Daniel Suarez 👋</h1>
   <p><b>Estudiante de Ingeniería de Sistemas y Computación<br/>Full Stack Developer & Sistemas Embebidos</b></p>
 
   <p>
