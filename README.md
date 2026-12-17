@@ -1,5 +1,5 @@
 <div>
-  <img align="right" width="250" src="./assets/coding.gif" alt="Animación de desarrollo" />
+  <img align="right" width="250" src="./coding.gif" alt="Animación de desarrollo" />
 
   <h1>Hola, soy Daniel Suarez 👋</h1>
   <p><b>Estudiante de Ingeniería de Sistemas y Computación<br/>Full Stack Developer & Sistemas Embebidos</b></p>
