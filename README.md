@@ -1,28 +1,44 @@
-<div align="center">
-  <h1>Hola, soy Daniel Suarez 👋💻</h1>
-  <p><b>Estudiante de Ingeniería de Sistemas y Computación | Full Stack & Sistemas Embebidos</b></p>
+<div>
+  <img align="right" width="250" src="./assets/coding.gif" alt="Animación de desarrollo" />
+
+  <h1>Hola, soy Daniel Suarez 👋</h1>
+  <p><b>Estudiante de Ingeniería de Sistemas y Computación<br/>Full Stack Developer & Sistemas Embebidos</b></p>
+
+  <p>
+    <a href="mailto:danielsuarezsandboard@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+    <a href="www.linkedin.com/in/daniel-suarez-6b3b54456">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="https://www.instagram.com/danii.sz_/">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    </a>
+  </p>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Construyendo+Apps+Web+Full+Stack;Software%2C+Automatizaci%C3%B3n+%26+Sistemas+Embebidos;TypeScript+%7C+React+%7C+Python+%7C+C%2B%2B" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=36BCF7&center=false&vCenter=true&width=440&lines=Apps+Web+Full+Stack+%26+APIs;Automatizaci%C3%B3n+%26+Embebidos;TypeScript+%7C+React+%7C+Python+%7C+C%2B%2B" alt="Typing SVG" />
   </a>
 </div>
 
----
+<br/>
 
 ### Frontend & Web
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,astro" />
 </p>
 
 ### Backend, Bases de Datos & Embebidos
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=py,nodejs,nestjs,cpp,arduino,mysql,postgres,supabase" />
 </p>
 
 ### Herramientas & Despliegue
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,figma" />
 </p>
+
+<br clear="right"/>
 
 ---
 
@@ -47,25 +63,11 @@ const whatDrivesMe = {
 
 ### 🛠️ Tech Skills
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</p>
+- **Lenguajes:** TypeScript | JavaScript | Python | C++ | HTML5 | CSS3
+- **Frontend:** React | Vite | Astro | Tailwind CSS
+- **Backend & BD:** Node.js | NestJS | Supabase | PostgreSQL | MySQL
+- **Embebidos:** Arduino | ESP32
+- **Herramientas & Deploy:** Git | GitHub | VS Code | Postman | Vercel | Netlify | Figma
 
 ---
 
@@ -80,18 +82,41 @@ const whatDrivesMe = {
   <img src="https://streak-stats.demolab.com?user=danielsuarez-dev&theme=tokyonight&hide_border=true" />
 </div>
 
+<!-- Opcional: descomenta si quieres añadir la gráfica de actividad -->
+<!--
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=danielsuarez-dev&theme=tokyo-night&hide_border=true" width="95%" />
+</div>
+-->
+
 ---
 
 ### 📫 Conectemos
 
-<p align="left">
+Siempre estoy abierto a colaborar en proyectos interesantes, ideas académicas o charlar sobre tecnología.
+
+<p>
   <a href="mailto:danielsuarezsandboard@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/www.linkedin.com/in/daniel-suarez-6b3b54456">
+  <a href="www.linkedin.com/in/daniel-suarez-6b3b54456">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/https://www.instagram.com/danii.sz_/">
+  <a href="https://www.instagram.com/danii.sz_/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
+
+<!-- Footer degradado -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:70A5FD,100:8A2BE2&height=110&section=footer" width="100%" />
+
+<div align="center">
+  <h3>🤍 ¡Gracias por visitar!</h3>
+  <p><i>"La mejor forma de predecir el futuro es crearlo."</i></p>
+
+  <img src="https://img.shields.io/github/followers/danielsuarez-dev?style=for-the-badge&color=36BCF7&labelColor=1a1b27" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/danielsuarez-dev?style=for-the-badge&color=70A5FD&labelColor=1a1b27" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=danielsuarez-dev&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+
+  <p><sub>Hecho con 🤍 por Daniel Suarez</sub></p>
+</div>
