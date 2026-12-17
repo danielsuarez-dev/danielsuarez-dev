@@ -3,22 +3,16 @@
 <div>
   <img align="right" width="320" src="./coding.svg" alt="Animación de desarrollo" />
 
-  <p><b>Estudiante de Ingeniería de Sistemas y Computación<br/>Full Stack Developer & Sistemas Embebidos</b></p>
+  <p><b>Estudiante de Ingeniería de Sistemas y Computación<br/>Software Developer | Full Stack & Inteligencia Artificial</b></p>
 
   <p>
-    <a href="mailto:danielsuarezsandboard@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-    <a href="https://www.linkedin.com/in/daniel-suarez-6b3b54456">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://www.instagram.com/danii.sz_/">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-    </a>
+    <a href="mailto:danielsuarezsandboard@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+    <a href="https://www.linkedin.com/in/daniel-suarez-6b3b54456"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.instagram.com/danii.sz_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   </p>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=36BCF7&center=false&vCenter=true&width=440&lines=Apps+Web+Full+Stack+%26+APIs;Automatizaci%C3%B3n+%26+Embebidos;TypeScript+%7C+React+%7C+Python+%7C+C%2B%2B" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=36BCF7&center=false&vCenter=true&width=450&lines=Desarrollo+de+Software+%26+Full+Stack;Inteligencia+Artificial+%26+Agentes;TypeScript+%7C+React+%7C+Node.js+%7C+Python" alt="Typing SVG" />
   </a>
 </div>
 
@@ -29,9 +23,9 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,astro" />
 </p>
 
-### Backend, Bases de Datos & Embebidos
+### Backend & Bases de Datos
 <p>
-  <img src="https://skillicons.dev/icons?i=py,nodejs,nestjs,cpp,arduino,mysql,postgres,supabase" />
+  <img src="https://skillicons.dev/icons?i=py,nodejs,nestjs,postgres,mysql,supabase" />
 </p>
 
 ### Herramientas & Despliegue
@@ -46,17 +40,17 @@
 ### 👨‍💻 Sobre mí
 
 - 🎓 Estudiante de Ingeniería de Sistemas y Computación en la **Universidad de Cundinamarca**
-- 💻 Desarrollo web Full Stack con **TypeScript, React, NestJS y Supabase**
-- ⚡ Proyectos en **Python**, **C++** y sistemas embebidos con **Arduino / ESP32**
-- 🚀 Enfocado en llevar ideas desde clase hasta prototipos funcionales y bien diseñados
-- 🤝 Abierto a colaborar en proyectos de software, automatización y open source
+- 💻 Desarrollo de software y aplicaciones web **Full Stack** con **TypeScript, React, Node.js, NestJS y Supabase**
+- 🤖 Apasionado por la **Inteligencia Artificial aplicada al desarrollo**, agentes de IA y automatización con **Python**
+- 🏗️ Enfocado en construir APIs modernas, arquitectura limpia, buenas prácticas y despliegues en producción
+- 🤝 Abierto a colaborar en proyectos de software, desarrollo web e inteligencia artificial
 
 ```typescript
 const whatDrivesMe = {
-  mission: "Convertir problemas reales en soluciones de software útiles y limpias",
-  passion: "Combinar desarrollo web, automatización e interfaces con buen diseño",
-  growth: "Mejorando cada día en arquitectura, Full Stack e inglés técnico",
-  impact: "Construir proyectos que aporten valor real más allá del código"
+  mission: "Convertir problemas reales en software útil, escalable y limpio",
+  passion: "Desarrollo Full Stack, arquitectura de software e IA aplicada",
+  growth: "Aprendiendo continuamente sobre agentes de IA, APIs modernas y buenas prácticas",
+  impact: "Construir productos que aporten valor real más allá del código"
 };
 ```
 
@@ -64,10 +58,10 @@ const whatDrivesMe = {
 
 ### 🛠️ Tech Skills
 
-- **Lenguajes:** TypeScript | JavaScript | Python | C++ | HTML5 | CSS3
+- **Lenguajes:** TypeScript | JavaScript | Python | HTML5 | CSS3
 - **Frontend:** React | Vite | Astro | Tailwind CSS
 - **Backend & BD:** Node.js | NestJS | Supabase | PostgreSQL | MySQL
-- **Embebidos:** Arduino | ESP32
+- **IA & Automatización:** Flujos de desarrollo con IA | Agentes de IA | Automatización con Python
 - **Herramientas & Deploy:** Git | GitHub | VS Code | Postman | Vercel | Netlify | Figma
 
 ---
@@ -97,15 +91,9 @@ const whatDrivesMe = {
 Siempre estoy abierto a colaborar en proyectos interesantes, ideas académicas o charlar sobre tecnología.
 
 <p>
-  <a href="mailto:danielsuarezsandboard@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/daniel-suarez-6b3b54456">">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/danii.sz_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  <a href="mailto:danielsuarezsandboard@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/daniel-suarez-6b3b54456"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/danii.sz_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <!-- Footer degradado -->
@@ -114,10 +102,6 @@ Siempre estoy abierto a colaborar en proyectos interesantes, ideas académicas o
 <div align="center">
   <h3>🤍 ¡Gracias por visitar!</h3>
   <p><i>"La mejor forma de predecir el futuro es crearlo."</i></p>
-
-  <img src="https://img.shields.io/github/followers/danielsuarez-dev?style=for-the-badge&color=36BCF7&labelColor=1a1b27" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/danielsuarez-dev?style=for-the-badge&color=70A5FD&labelColor=1a1b27" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=danielsuarez-dev&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
 
   <p><sub>Hecho con 🤍 por Daniel Suarez</sub></p>
 </div>
