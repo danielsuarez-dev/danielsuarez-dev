@@ -66,6 +66,15 @@ const whatDrivesMe = {
 
 ---
 
+### 🏆 Credenciales e Insignias
+
+<a href="https://www.credly.com/badges/79297ed8-dbfd-429e-ad5a-8dc42a9e3b46/public_url" target="_blank">
+  <img src="./copilot-pro-badge.png" width="130" alt="Microsoft Pro Badge: GitHub Copilot - Proficient" />
+</a>
+```
+
+---
+
 ### 📊 Estadísticas en GitHub
 
 <div align="center">
