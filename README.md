@@ -41,7 +41,7 @@
 
 - 🎓 Estudiante de Ingeniería de Sistemas y Computación en la **Universidad de Cundinamarca**
 - 💻 Desarrollo de software y aplicaciones web **Full Stack** con **TypeScript, React, Node.js, NestJS y Supabase**
-- 🤖 Apasionado por la **Inteligencia Artificial aplicada al desarrollo**, agentes de IA y automatización con **Python**
+- 🤖 Apasionado por la **Inteligencia Artificial aplicada al desarrollo**, agentes de IA y automatización
 - 🏗️ Enfocado en construir APIs modernas, arquitectura limpia, buenas prácticas y despliegues en producción
 - 🤝 Abierto a colaborar en proyectos de software, desarrollo web e inteligencia artificial
 
@@ -61,7 +61,7 @@ const whatDrivesMe = {
 - **Lenguajes:** TypeScript | JavaScript | Python | HTML5 | CSS3
 - **Frontend:** React | Vite | Astro | Tailwind CSS
 - **Backend & BD:** Node.js | NestJS | Supabase | PostgreSQL | MySQL
-- **IA & Automatización:** Flujos de desarrollo con IA | Agentes de IA | Automatización con Python
+- **IA & Automatización:** Flujos de desarrollo con IA | Agentes de IA | 
 - **Herramientas & Deploy:** Git | GitHub | VS Code | Postman | Vercel | Netlify | Figma
 
 ---
